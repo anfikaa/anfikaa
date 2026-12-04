@@ -88,15 +88,6 @@ What drives me:
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=anfikaa&show_icons=true&theme=tokyonight&hide_border=true" alt="stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anfikaa&layout=compact&theme=tokyonight&hide_border=true" alt="top langs"/>
-</p>
-
----
-
 ## 📫 Let's Connect
 
 <p align="left">
